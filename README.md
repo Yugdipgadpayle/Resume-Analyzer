@@ -124,11 +124,13 @@ GET  /api/v1/dashboard/stats
 ### Backend on Render
 
 1. Push this `resume-analyzer` folder to GitHub.
-2. In Render, create a new Blueprint from the repository and select `render.yaml`.
-3. Render will create:
-   - `resume-analyzer-api`
-   - `resume-analyzer-db`
-4. After deploy, open:
+2. Create or reuse a PostgreSQL database.
+   - If Render says you cannot create another free database, use your existing Render database or create a free database on Neon/Supabase.
+   - Copy the database connection string.
+3. In Render, create a new Blueprint from the repository and select `render.yaml`.
+4. When Render asks for `DATABASE_URL`, paste your PostgreSQL connection string.
+5. Render will create the backend service `resume-analyzer-api`.
+6. After deploy, open:
 
 ```txt
 https://your-render-service.onrender.com/docs
@@ -141,7 +143,7 @@ Root directory: backend
 Runtime: Docker
 Health check path: /health
 Environment:
-  DATABASE_URL=<Render Postgres internal database URL>
+  DATABASE_URL=<PostgreSQL connection string>
   SECRET_KEY=<long random string>
   AI_PROVIDER=mock
   CORS_ORIGIN_REGEX=^https?://(localhost|127\.0\.0\.1)(:\d+)?$|^https://.*\.vercel\.app$
