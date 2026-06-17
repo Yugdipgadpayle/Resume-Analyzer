@@ -1,0 +1,3 @@
+Full Stack Developer Intern
+
+We are looking for a Full Stack Developer Intern with strong skills in Python, JavaScript, React, FastAPI, SQL, PostgreSQL, Docker, Git, REST API development, and cloud deployment. The candidate should understand data structures, algorithms, authentication, API design, and responsive UI development. Experience with machine learning or NLP projects is a plus.

@@ -1,0 +1,23 @@
+Alex Kumar
+alex.kumar@example.com
++91 98765 43210
+
+Summary
+Final-year computer science engineering student focused on full stack development and AI applications.
+
+Skills
+Python, JavaScript, React, FastAPI, SQL, PostgreSQL, Docker, Git, Machine Learning, NLP, Tailwind, REST API
+
+Projects
+AI Resume Analyzer: Built a FastAPI and React platform that parses resumes, compares job descriptions, and generates ATS reports.
+Inventory Dashboard: Implemented analytics charts and role-based APIs for stock insights.
+
+Experience
+Software Developer Intern, 2025
+Implemented REST APIs, optimized SQL queries, and improved dashboard load time by 30 percent.
+
+Education
+B.Tech in Computer Science Engineering
+
+Certifications
+Python Programming, Cloud Fundamentals
